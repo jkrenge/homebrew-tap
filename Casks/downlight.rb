@@ -1,6 +1,6 @@
 cask "downlight" do
-  version "1.0"
-  sha256 "54b2b55d9b69a50aa7cccc0fab052c87575289c810a994fee0d3e432b8fd3bcc"
+  version "1.1"
+  sha256 "16ea780d6821af6f43e3634a8443d865caf3c2cbc960b71776f01445232a93db"
 
   url "https://github.com/jkrenge/downlight/releases/download/v#{version}/Downlight-#{version}.zip"
   name "Downlight"
