@@ -16,4 +16,6 @@ cask "downlight" do
     "~/Library/Containers/io.github.jkrenge.downlight.preview",
     "~/Library/Preferences/io.github.jkrenge.downlight.plist",
   ]
+
+  caveats "Open Downlight once to turn on its Quick Look previews."
 end
